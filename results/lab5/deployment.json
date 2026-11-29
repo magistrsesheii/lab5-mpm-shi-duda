@@ -1,0 +1,20 @@
+{
+ "device": "NVIDIA GeForce GTX 1060 6GB",
+ "feature_ae": {
+  "fps_gpu": 90.84926811134828,
+  "fps_cpu": 30.569788694203005,
+  "checkpoint_mb": 1.193093,
+  "needs_gradcam_for_explanation": true
+ },
+ "cae": {
+  "fps_gpu": 282.1384926876841,
+  "fps_cpu": 143.41396396232523,
+  "checkpoint_mb": 1.872013,
+  "needs_gradcam_for_explanation": false
+ },
+ "xai_overhead_ms": {
+  "ig_cae": 159.87699500002842,
+  "smoothgrad_cae": 154.13234083333313,
+  "gradcam": 44.34539850005118
+ }
+}

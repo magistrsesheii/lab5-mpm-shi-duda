@@ -1,0 +1,44 @@
+{
+ "layers": {
+  "encoder.0": {
+   "shape": "256x512",
+   "frobenius": 18.470457077026367,
+   "spectral": 4.422067642211914,
+   "effective_rank": 221.51742553710938,
+   "rank_99pct": 227,
+   "condition": 17.63322639465332
+  },
+  "encoder.3": {
+   "shape": "64x256",
+   "frobenius": 7.019552230834961,
+   "spectral": 1.109427809715271,
+   "effective_rank": 63.29487228393555,
+   "rank_99pct": 63,
+   "condition": 1.807310938835144
+  },
+  "decoder.0": {
+   "shape": "256x64",
+   "frobenius": 11.654603958129883,
+   "spectral": 2.3901405334472656,
+   "effective_rank": 62.84346389770508,
+   "rank_99pct": 63,
+   "condition": 2.325554609298706
+  },
+  "decoder.3": {
+   "shape": "512x256",
+   "frobenius": 20.00315284729004,
+   "spectral": 2.332968235015869,
+   "effective_rank": 229.19435119628906,
+   "rank_99pct": 229,
+   "condition": 46.96631622314453
+  }
+ },
+ "composite": {
+  "shape": "512x512",
+  "frobenius": 18.090360641479492,
+  "spectral": 4.272383213043213,
+  "effective_rank": 61.74043655395508,
+  "rank_99pct": 63,
+  "condition": 86796451840.0
+ }
+}

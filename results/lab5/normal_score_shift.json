@@ -1,0 +1,12 @@
+{
+ "feature_ae": {
+  "validation_mean": 0.35471255363275606,
+  "test_normal_mean": 0.3511568068004236,
+  "test_anomaly_max": 0.9748924374580383
+ },
+ "cae": {
+  "validation_mean": 0.00796560880068379,
+  "test_normal_mean": 0.006639231632395488,
+  "test_anomaly_max": 0.011549076065421104
+ }
+}
